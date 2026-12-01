@@ -66,7 +66,7 @@ const translations = {
         "projects.title": "PROYECTOS DESTACADOS",
         "projects.type01": "PROJECT / 01",
         "projects.title01": "SPORT MEDICAL",
-        "projects.description01": "Aplicación multiplatadormas para gestión de asistencias y tratamiendos terapeuticos. Ademas de sesiones de pacientes.",
+        "projects.description01": "Aplicación multiplataformas para gestión de asistencias y tratamiendos terapeuticos. Ademas de sesiones de pacientes.",
         "projects.alt01": "Vista previa del proyecto [Sport medical]",
         "projects.github01": "Código de [Sport medical] en GitHub",
         "projects.live01": "Sport Medical en vivo",
